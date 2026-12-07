@@ -1,0 +1,15 @@
+# Python gRPC Greeter Demo
+
+A minimal Python gRPC microservice (`Greeter / SayHello`) demonstrating Protobuf code generation, error handling (`INVALID_ARGUMENT`), automated `pytest` contract tests, and GitHub Actions CI.
+
+## Project Structure
+
+```text
+grpc-demo/
+├── .github/workflows/test.yml  # GitHub Actions CI workflow
+├── tests/test_greeter.py       # Positive & negative pytest contract tests
+├── greeter.proto               # Protobuf service & message definitions
+├── server.py                   # gRPC server with input validation
+├── client.py                   # Sample gRPC client
+├── requirements.txt            # Python dependencies
+└── .gitignore
